@@ -46,3 +46,15 @@ Appointy is a full-stack web application designed to make healthcare accessible 
 ---
 
 ## 📦 Folder Structure
+
+appointy/
+├── client/          # Frontend (React.js)
+├── server/          # Backend (Node.js, Express.js)
+├── models/          # MongoDB Schemas
+├── controllers/     # API Controllers
+├── routes/          # API Routes
+├── middleware/      # Authentication and Error Handling
+├── config/          # Configuration Files
+├── utils/           # Utility Functions
+├── public/          # Static Files
+└── .env             # Environment Variables
